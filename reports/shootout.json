@@ -1,0 +1,1276 @@
+{
+  "champ": {
+    "gen": 29,
+    "genes": [
+      -2.14548,
+      -0.78743,
+      -0.25179,
+      1.31559,
+      -0.03954,
+      -0.45807,
+      -0.07278,
+      1.00845,
+      2.18393,
+      -1.91738,
+      0.73407,
+      1.07832,
+      0.09535,
+      0.29555,
+      0.25753,
+      0.63043,
+      -0.64347,
+      0.73722,
+      -1.3161,
+      0.73287
+    ]
+  },
+  "results": [
+    {
+      "i": 0,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.114,
+          "trigger": 205,
+          "guard": 180
+        }
+      },
+      "tests": [
+        {
+          "wins": 44,
+          "losses": 44,
+          "draws": 104,
+          "bankWins": 4,
+          "directWins": 38,
+          "mySuicides": 2,
+          "otherSuicides": 2,
+          "shots": 4908,
+          "enemyShots": 4908,
+          "ticks": 284046,
+          "stalled": 0
+        },
+        {
+          "wins": 39,
+          "losses": 13,
+          "draws": 68,
+          "bankWins": 1,
+          "directWins": 38,
+          "mySuicides": 1,
+          "otherSuicides": 0,
+          "shots": 2812,
+          "enemyShots": 2679,
+          "ticks": 166712,
+          "stalled": 0
+        },
+        {
+          "wins": 73,
+          "losses": 15,
+          "draws": 12,
+          "bankWins": 4,
+          "directWins": 67,
+          "mySuicides": 3,
+          "otherSuicides": 2,
+          "shots": 1892,
+          "enemyShots": 1609,
+          "ticks": 96472,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 156,
+        "losses": 72,
+        "draws": 184,
+        "bankWins": 9,
+        "directWins": 143,
+        "mySuicides": 6,
+        "otherSuicides": 4,
+        "shots": 9612,
+        "enemyShots": 9196,
+        "ticks": 547230,
+        "stalled": 0
+      },
+      "score": 0.6019417475728155
+    },
+    {
+      "i": 1,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.08,
+          "trigger": 160,
+          "guard": 200,
+          "late": 1
+        }
+      },
+      "tests": [
+        {
+          "wins": 48,
+          "losses": 40,
+          "draws": 104,
+          "bankWins": 8,
+          "directWins": 36,
+          "mySuicides": 2,
+          "otherSuicides": 4,
+          "shots": 4604,
+          "enemyShots": 4638,
+          "ticks": 271431,
+          "stalled": 0
+        },
+        {
+          "wins": 33,
+          "losses": 31,
+          "draws": 56,
+          "bankWins": 2,
+          "directWins": 31,
+          "mySuicides": 5,
+          "otherSuicides": 0,
+          "shots": 2751,
+          "enemyShots": 2622,
+          "ticks": 161907,
+          "stalled": 0
+        },
+        {
+          "wins": 67,
+          "losses": 17,
+          "draws": 16,
+          "bankWins": 3,
+          "directWins": 60,
+          "mySuicides": 5,
+          "otherSuicides": 4,
+          "shots": 1863,
+          "enemyShots": 1600,
+          "ticks": 96155,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 148,
+        "losses": 88,
+        "draws": 176,
+        "bankWins": 13,
+        "directWins": 127,
+        "mySuicides": 12,
+        "otherSuicides": 8,
+        "shots": 9218,
+        "enemyShots": 8860,
+        "ticks": 529493,
+        "stalled": 0
+      },
+      "score": 0.5728155339805825
+    },
+    {
+      "i": 2,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.09,
+          "mix": 0.68,
+          "trigger": 145,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 57,
+          "losses": 45,
+          "draws": 90,
+          "bankWins": 8,
+          "directWins": 47,
+          "mySuicides": 2,
+          "otherSuicides": 2,
+          "shots": 4417,
+          "enemyShots": 4508,
+          "ticks": 262604,
+          "stalled": 0
+        },
+        {
+          "wins": 47,
+          "losses": 19,
+          "draws": 54,
+          "bankWins": 0,
+          "directWins": 44,
+          "mySuicides": 1,
+          "otherSuicides": 3,
+          "shots": 2567,
+          "enemyShots": 2472,
+          "ticks": 154095,
+          "stalled": 0
+        },
+        {
+          "wins": 52,
+          "losses": 25,
+          "draws": 23,
+          "bankWins": 3,
+          "directWins": 47,
+          "mySuicides": 3,
+          "otherSuicides": 2,
+          "shots": 1964,
+          "enemyShots": 1730,
+          "ticks": 101603,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 156,
+        "losses": 89,
+        "draws": 167,
+        "bankWins": 11,
+        "directWins": 138,
+        "mySuicides": 6,
+        "otherSuicides": 7,
+        "shots": 8948,
+        "enemyShots": 8710,
+        "ticks": 518302,
+        "stalled": 0
+      },
+      "score": 0.5813106796116505
+    },
+    {
+      "i": 3,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.09,
+          "mix": 1,
+          "trigger": 145,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 51,
+          "losses": 39,
+          "draws": 102,
+          "bankWins": 4,
+          "directWins": 45,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 4464,
+          "enemyShots": 4589,
+          "ticks": 268294,
+          "stalled": 0
+        },
+        {
+          "wins": 46,
+          "losses": 17,
+          "draws": 57,
+          "bankWins": 2,
+          "directWins": 43,
+          "mySuicides": 3,
+          "otherSuicides": 1,
+          "shots": 2627,
+          "enemyShots": 2528,
+          "ticks": 157245,
+          "stalled": 0
+        },
+        {
+          "wins": 60,
+          "losses": 19,
+          "draws": 21,
+          "bankWins": 7,
+          "directWins": 48,
+          "mySuicides": 3,
+          "otherSuicides": 5,
+          "shots": 1846,
+          "enemyShots": 1607,
+          "ticks": 96328,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 157,
+        "losses": 75,
+        "draws": 180,
+        "bankWins": 13,
+        "directWins": 136,
+        "mySuicides": 7,
+        "otherSuicides": 8,
+        "shots": 8937,
+        "enemyShots": 8724,
+        "ticks": 521867,
+        "stalled": 0
+      },
+      "score": 0.5995145631067961
+    },
+    {
+      "i": 4,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.09,
+          "mix": 1.32,
+          "trigger": 145,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 52,
+          "losses": 39,
+          "draws": 101,
+          "bankWins": 6,
+          "directWins": 46,
+          "mySuicides": 1,
+          "otherSuicides": 0,
+          "shots": 4598,
+          "enemyShots": 4766,
+          "ticks": 275537,
+          "stalled": 0
+        },
+        {
+          "wins": 50,
+          "losses": 22,
+          "draws": 48,
+          "bankWins": 2,
+          "directWins": 47,
+          "mySuicides": 1,
+          "otherSuicides": 1,
+          "shots": 2619,
+          "enemyShots": 2481,
+          "ticks": 156391,
+          "stalled": 0
+        },
+        {
+          "wins": 55,
+          "losses": 20,
+          "draws": 25,
+          "bankWins": 3,
+          "directWins": 51,
+          "mySuicides": 4,
+          "otherSuicides": 1,
+          "shots": 2058,
+          "enemyShots": 1822,
+          "ticks": 106893,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 157,
+        "losses": 81,
+        "draws": 174,
+        "bankWins": 11,
+        "directWins": 144,
+        "mySuicides": 6,
+        "otherSuicides": 2,
+        "shots": 9275,
+        "enemyShots": 9069,
+        "ticks": 538821,
+        "stalled": 0
+      },
+      "score": 0.5922330097087378
+    },
+    {
+      "i": 5,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.14,
+          "mix": 0.68,
+          "trigger": 215,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 58,
+          "losses": 40,
+          "draws": 94,
+          "bankWins": 7,
+          "directWins": 49,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 4401,
+          "enemyShots": 4434,
+          "ticks": 259196,
+          "stalled": 0
+        },
+        {
+          "wins": 39,
+          "losses": 21,
+          "draws": 60,
+          "bankWins": 3,
+          "directWins": 35,
+          "mySuicides": 1,
+          "otherSuicides": 1,
+          "shots": 2883,
+          "enemyShots": 2773,
+          "ticks": 169891,
+          "stalled": 0
+        },
+        {
+          "wins": 64,
+          "losses": 17,
+          "draws": 19,
+          "bankWins": 4,
+          "directWins": 58,
+          "mySuicides": 2,
+          "otherSuicides": 2,
+          "shots": 1833,
+          "enemyShots": 1591,
+          "ticks": 94311,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 161,
+        "losses": 78,
+        "draws": 173,
+        "bankWins": 14,
+        "directWins": 142,
+        "mySuicides": 4,
+        "otherSuicides": 5,
+        "shots": 9117,
+        "enemyShots": 8798,
+        "ticks": 523398,
+        "stalled": 0
+      },
+      "score": 0.6007281553398058
+    },
+    {
+      "i": 6,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.14,
+          "mix": 1,
+          "trigger": 215,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 50,
+          "losses": 37,
+          "draws": 105,
+          "bankWins": 4,
+          "directWins": 44,
+          "mySuicides": 2,
+          "otherSuicides": 2,
+          "shots": 4444,
+          "enemyShots": 4518,
+          "ticks": 265173,
+          "stalled": 0
+        },
+        {
+          "wins": 42,
+          "losses": 15,
+          "draws": 63,
+          "bankWins": 5,
+          "directWins": 36,
+          "mySuicides": 0,
+          "otherSuicides": 1,
+          "shots": 2710,
+          "enemyShots": 2640,
+          "ticks": 160982,
+          "stalled": 0
+        },
+        {
+          "wins": 63,
+          "losses": 18,
+          "draws": 19,
+          "bankWins": 6,
+          "directWins": 56,
+          "mySuicides": 3,
+          "otherSuicides": 1,
+          "shots": 1885,
+          "enemyShots": 1598,
+          "ticks": 97745,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 155,
+        "losses": 70,
+        "draws": 187,
+        "bankWins": 15,
+        "directWins": 136,
+        "mySuicides": 5,
+        "otherSuicides": 4,
+        "shots": 9039,
+        "enemyShots": 8756,
+        "ticks": 523900,
+        "stalled": 0
+      },
+      "score": 0.6031553398058253
+    },
+    {
+      "i": 7,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.14,
+          "mix": 1.32,
+          "trigger": 215,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 51,
+          "losses": 45,
+          "draws": 96,
+          "bankWins": 7,
+          "directWins": 40,
+          "mySuicides": 0,
+          "otherSuicides": 4,
+          "shots": 4411,
+          "enemyShots": 4510,
+          "ticks": 264704,
+          "stalled": 0
+        },
+        {
+          "wins": 40,
+          "losses": 18,
+          "draws": 62,
+          "bankWins": 4,
+          "directWins": 34,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 2806,
+          "enemyShots": 2717,
+          "ticks": 166184,
+          "stalled": 0
+        },
+        {
+          "wins": 62,
+          "losses": 12,
+          "draws": 26,
+          "bankWins": 2,
+          "directWins": 58,
+          "mySuicides": 2,
+          "otherSuicides": 2,
+          "shots": 2088,
+          "enemyShots": 1818,
+          "ticks": 107383,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 153,
+        "losses": 75,
+        "draws": 184,
+        "bankWins": 13,
+        "directWins": 132,
+        "mySuicides": 3,
+        "otherSuicides": 8,
+        "shots": 9305,
+        "enemyShots": 9045,
+        "ticks": 538271,
+        "stalled": 0
+      },
+      "score": 0.5946601941747572
+    },
+    {
+      "i": 8,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.18,
+          "mix": 0.68,
+          "trigger": 215,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 48,
+          "losses": 38,
+          "draws": 106,
+          "bankWins": 9,
+          "directWins": 38,
+          "mySuicides": 2,
+          "otherSuicides": 1,
+          "shots": 4469,
+          "enemyShots": 4545,
+          "ticks": 266763,
+          "stalled": 0
+        },
+        {
+          "wins": 48,
+          "losses": 19,
+          "draws": 53,
+          "bankWins": 3,
+          "directWins": 44,
+          "mySuicides": 0,
+          "otherSuicides": 1,
+          "shots": 2543,
+          "enemyShots": 2451,
+          "ticks": 152735,
+          "stalled": 0
+        },
+        {
+          "wins": 65,
+          "losses": 14,
+          "draws": 21,
+          "bankWins": 6,
+          "directWins": 55,
+          "mySuicides": 1,
+          "otherSuicides": 4,
+          "shots": 1858,
+          "enemyShots": 1582,
+          "ticks": 96012,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 161,
+        "losses": 71,
+        "draws": 180,
+        "bankWins": 18,
+        "directWins": 137,
+        "mySuicides": 3,
+        "otherSuicides": 6,
+        "shots": 8870,
+        "enemyShots": 8578,
+        "ticks": 515510,
+        "stalled": 0
+      },
+      "score": 0.6092233009708737
+    },
+    {
+      "i": 9,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.18,
+          "mix": 1,
+          "trigger": 215,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 52,
+          "losses": 34,
+          "draws": 106,
+          "bankWins": 5,
+          "directWins": 46,
+          "mySuicides": 3,
+          "otherSuicides": 1,
+          "shots": 4538,
+          "enemyShots": 4640,
+          "ticks": 274315,
+          "stalled": 0
+        },
+        {
+          "wins": 57,
+          "losses": 14,
+          "draws": 49,
+          "bankWins": 3,
+          "directWins": 52,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 2536,
+          "enemyShots": 2472,
+          "ticks": 153988,
+          "stalled": 0
+        },
+        {
+          "wins": 67,
+          "losses": 16,
+          "draws": 17,
+          "bankWins": 5,
+          "directWins": 61,
+          "mySuicides": 1,
+          "otherSuicides": 1,
+          "shots": 1882,
+          "enemyShots": 1616,
+          "ticks": 97498,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 176,
+        "losses": 64,
+        "draws": 172,
+        "bankWins": 13,
+        "directWins": 159,
+        "mySuicides": 5,
+        "otherSuicides": 4,
+        "shots": 8956,
+        "enemyShots": 8728,
+        "ticks": 525801,
+        "stalled": 0
+      },
+      "score": 0.6359223300970874
+    },
+    {
+      "i": 10,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.18,
+          "mix": 1.32,
+          "trigger": 215,
+          "guard": 254,
+          "edge": 0.7
+        }
+      },
+      "tests": [
+        {
+          "wins": 53,
+          "losses": 43,
+          "draws": 96,
+          "bankWins": 7,
+          "directWins": 44,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 4446,
+          "enemyShots": 4611,
+          "ticks": 266024,
+          "stalled": 0
+        },
+        {
+          "wins": 51,
+          "losses": 16,
+          "draws": 53,
+          "bankWins": 4,
+          "directWins": 46,
+          "mySuicides": 0,
+          "otherSuicides": 1,
+          "shots": 2620,
+          "enemyShots": 2569,
+          "ticks": 157490,
+          "stalled": 0
+        },
+        {
+          "wins": 65,
+          "losses": 11,
+          "draws": 24,
+          "bankWins": 3,
+          "directWins": 60,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 2005,
+          "enemyShots": 1725,
+          "ticks": 103305,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 169,
+        "losses": 70,
+        "draws": 173,
+        "bankWins": 14,
+        "directWins": 150,
+        "mySuicides": 2,
+        "otherSuicides": 5,
+        "shots": 9071,
+        "enemyShots": 8905,
+        "ticks": 526819,
+        "stalled": 0
+      },
+      "score": 0.6201456310679612
+    },
+    {
+      "i": 11,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.125,
+          "mix": 0.94,
+          "trigger": 245,
+          "guard": 0,
+          "edge": 0.88,
+          "late": 1
+        }
+      },
+      "tests": [
+        {
+          "wins": 38,
+          "losses": 60,
+          "draws": 94,
+          "bankWins": 6,
+          "directWins": 29,
+          "mySuicides": 3,
+          "otherSuicides": 3,
+          "shots": 4354,
+          "enemyShots": 4399,
+          "ticks": 257159,
+          "stalled": 0
+        },
+        {
+          "wins": 43,
+          "losses": 30,
+          "draws": 47,
+          "bankWins": 3,
+          "directWins": 37,
+          "mySuicides": 1,
+          "otherSuicides": 3,
+          "shots": 2447,
+          "enemyShots": 2337,
+          "ticks": 145029,
+          "stalled": 0
+        },
+        {
+          "wins": 46,
+          "losses": 38,
+          "draws": 16,
+          "bankWins": 2,
+          "directWins": 42,
+          "mySuicides": 3,
+          "otherSuicides": 2,
+          "shots": 1870,
+          "enemyShots": 1585,
+          "ticks": 95355,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 127,
+        "losses": 128,
+        "draws": 157,
+        "bankWins": 11,
+        "directWins": 108,
+        "mySuicides": 7,
+        "otherSuicides": 8,
+        "shots": 8671,
+        "enemyShots": 8321,
+        "ticks": 497543,
+        "stalled": 0
+      },
+      "score": 0.4987864077669903
+    },
+    {
+      "i": 12,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.125,
+          "mix": 0.94,
+          "trigger": 245,
+          "guard": 145,
+          "edge": 0.88,
+          "late": 1
+        }
+      },
+      "tests": [
+        {
+          "wins": 46,
+          "losses": 39,
+          "draws": 107,
+          "bankWins": 5,
+          "directWins": 38,
+          "mySuicides": 1,
+          "otherSuicides": 3,
+          "shots": 4535,
+          "enemyShots": 4622,
+          "ticks": 270494,
+          "stalled": 0
+        },
+        {
+          "wins": 47,
+          "losses": 18,
+          "draws": 55,
+          "bankWins": 4,
+          "directWins": 41,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 2693,
+          "enemyShots": 2554,
+          "ticks": 155606,
+          "stalled": 0
+        },
+        {
+          "wins": 64,
+          "losses": 22,
+          "draws": 14,
+          "bankWins": 3,
+          "directWins": 61,
+          "mySuicides": 2,
+          "otherSuicides": 0,
+          "shots": 1812,
+          "enemyShots": 1537,
+          "ticks": 92804,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 157,
+        "losses": 79,
+        "draws": 176,
+        "bankWins": 12,
+        "directWins": 140,
+        "mySuicides": 4,
+        "otherSuicides": 5,
+        "shots": 9040,
+        "enemyShots": 8713,
+        "ticks": 518904,
+        "stalled": 0
+      },
+      "score": 0.5946601941747572
+    },
+    {
+      "i": 13,
+      "model": {
+        "genes": [
+          -2.14548,
+          -0.78743,
+          -0.25179,
+          1.31559,
+          -0.03954,
+          -0.45807,
+          -0.07278,
+          1.00845,
+          2.18393,
+          -1.91738,
+          0.73407,
+          1.07832,
+          0.09535,
+          0.29555,
+          0.25753,
+          0.63043,
+          -0.64347,
+          0.73722,
+          -1.3161,
+          0.73287
+        ],
+        "strategy": {
+          "nudge": 0.125,
+          "mix": 0.94,
+          "trigger": 245,
+          "guard": 220,
+          "edge": 0.88,
+          "late": 1
+        }
+      },
+      "tests": [
+        {
+          "wins": 49,
+          "losses": 43,
+          "draws": 100,
+          "bankWins": 6,
+          "directWins": 42,
+          "mySuicides": 0,
+          "otherSuicides": 1,
+          "shots": 4533,
+          "enemyShots": 4543,
+          "ticks": 266095,
+          "stalled": 0
+        },
+        {
+          "wins": 49,
+          "losses": 18,
+          "draws": 53,
+          "bankWins": 5,
+          "directWins": 42,
+          "mySuicides": 1,
+          "otherSuicides": 2,
+          "shots": 2594,
+          "enemyShots": 2483,
+          "ticks": 152999,
+          "stalled": 0
+        },
+        {
+          "wins": 65,
+          "losses": 19,
+          "draws": 16,
+          "bankWins": 3,
+          "directWins": 59,
+          "mySuicides": 1,
+          "otherSuicides": 3,
+          "shots": 1808,
+          "enemyShots": 1539,
+          "ticks": 93315,
+          "stalled": 0
+        }
+      ],
+      "total": {
+        "wins": 163,
+        "losses": 80,
+        "draws": 169,
+        "bankWins": 14,
+        "directWins": 143,
+        "mySuicides": 2,
+        "otherSuicides": 6,
+        "shots": 8935,
+        "enemyShots": 8565,
+        "ticks": 512409,
+        "stalled": 0
+      },
+      "score": 0.6007281553398058
+    }
+  ],
+  "games": 5768
+}

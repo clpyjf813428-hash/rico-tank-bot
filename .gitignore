@@ -1,0 +1,12 @@
+/training/samples/
+/logs/
+/qa/*.png
+/qa/*.jpg
+/dist/*.zip
+/dist/*.tmp
+__pycache__/
+*.py[cod]
+node_modules/
+*.local
+.DS_Store
+Thumbs.db

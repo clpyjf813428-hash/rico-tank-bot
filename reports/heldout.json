@@ -1,0 +1,211 @@
+{
+  "firstSeed": 1362000000,
+  "mapCount": 600,
+  "checks": {
+    "neutral": {
+      "wins": 618,
+      "losses": 271,
+      "draws": 311,
+      "bankWins": 71,
+      "directWins": 521,
+      "mySuicides": 20,
+      "otherSuicides": 26,
+      "shots": 25022,
+      "enemyShots": 23377,
+      "ticks": 1295552,
+      "stalled": 0,
+      "maps": 600,
+      "winPoints": 64.458,
+      "winPct": 51.5,
+      "lossPct": 22.583,
+      "drawPct": 25.917,
+      "interval": [
+        62.137,
+        66.779
+      ],
+      "byMap": [
+        66.375,
+        63.5,
+        63.5
+      ],
+      "bySide": [
+        63.75,
+        65.167
+      ]
+    },
+    "base": {
+      "wins": 755,
+      "losses": 200,
+      "draws": 245,
+      "bankWins": 57,
+      "directWins": 679,
+      "mySuicides": 27,
+      "otherSuicides": 19,
+      "shots": 23239,
+      "enemyShots": 20283,
+      "ticks": 1205667,
+      "stalled": 0,
+      "maps": 600,
+      "winPoints": 73.125,
+      "winPct": 62.917,
+      "lossPct": 16.667,
+      "drawPct": 20.417,
+      "interval": [
+        70.966,
+        75.284
+      ],
+      "byMap": [
+        73,
+        73.75,
+        72.625
+      ],
+      "bySide": [
+        72.417,
+        73.833
+      ]
+    },
+    "evolved": {
+      "wins": 462,
+      "losses": 188,
+      "draws": 550,
+      "bankWins": 32,
+      "directWins": 425,
+      "mySuicides": 11,
+      "otherSuicides": 5,
+      "shots": 26795,
+      "enemyShots": 25841,
+      "ticks": 1589450,
+      "stalled": 0,
+      "maps": 600,
+      "winPoints": 61.417,
+      "winPct": 38.5,
+      "lossPct": 15.667,
+      "drawPct": 45.833,
+      "interval": [
+        59.454,
+        63.38
+      ],
+      "byMap": [
+        61.375,
+        60.125,
+        62.75
+      ],
+      "bySide": [
+        61.083,
+        61.75
+      ]
+    },
+    "direct": {
+      "wins": 756,
+      "losses": 349,
+      "draws": 95,
+      "bankWins": 104,
+      "directWins": 574,
+      "mySuicides": 9,
+      "otherSuicides": 78,
+      "shots": 17179,
+      "enemyShots": 14662,
+      "ticks": 902717,
+      "stalled": 0,
+      "maps": 600,
+      "winPoints": 66.958,
+      "winPct": 63,
+      "lossPct": 29.083,
+      "drawPct": 7.917,
+      "interval": [
+        64.443,
+        69.473
+      ],
+      "byMap": [
+        66.75,
+        69,
+        65.125
+      ],
+      "bySide": [
+        66.917,
+        67
+      ]
+    },
+    "chaser": {
+      "wins": 1199,
+      "losses": 1,
+      "draws": 0,
+      "bankWins": 375,
+      "directWins": 790,
+      "mySuicides": 0,
+      "otherSuicides": 34,
+      "shots": 2541,
+      "enemyShots": 1470,
+      "ticks": 209627,
+      "stalled": 0,
+      "maps": 600,
+      "winPoints": 99.917,
+      "winPct": 99.917,
+      "lossPct": 0.083,
+      "drawPct": 0,
+      "interval": [
+        99.753,
+        100
+      ],
+      "byMap": [
+        100,
+        99.75,
+        100
+      ],
+      "bySide": [
+        99.833,
+        100
+      ]
+    },
+    "plain": {
+      "wins": 349,
+      "losses": 237,
+      "draws": 614,
+      "bankWins": 52,
+      "directWins": 285,
+      "mySuicides": 10,
+      "otherSuicides": 12,
+      "shots": 27668,
+      "enemyShots": 28258,
+      "ticks": 1662685,
+      "stalled": 0,
+      "maps": 600,
+      "winPoints": 54.667,
+      "winPct": 29.083,
+      "lossPct": 19.75,
+      "drawPct": 51.167,
+      "interval": [
+        52.79,
+        56.543
+      ],
+      "byMap": [
+        55.875,
+        54.125,
+        54
+      ],
+      "bySide": [
+        54.75,
+        54.583
+      ]
+    }
+  },
+  "order": [
+    "neutral",
+    "base",
+    "evolved",
+    "direct",
+    "chaser",
+    "plain"
+  ],
+  "battles": 7200,
+  "engineFiles": {
+    "engine/arena.js": "dcd92110faaef8fc0e053bb40bfcf8e8240b8eefdd1e4cfb16ec2540f6f2eeca",
+    "engine/pilot.js": "494c9a5faab6c491132ed247335a824d44bb0e814f24be7ef3105e327ba8070d",
+    "engine/duel.js": "68788cbda3409aa98c396c02e48b15567263dfd94d6d7d8a2edbd91d3d5a4389",
+    "engine/expert.js": "6765a064ab360d9ae87bd586d0d3b58780ab4b843b5ccdfb221127e73cb0c889",
+    "engine/forecast.js": "a6f9eeac3765de0c626ec1df9cdd6748ce195e72851085793523657b3d10cdda",
+    "reports/deployed.json": "8f7df90a43ee51cde78c094e6d05bd7ad08191ba711c8b59b3e3bd6e2dcaffb5",
+    "reports/movement.json": "17625acacf2eb3643ea26af543edb99814b935056bae846d6035be5d65d656b4"
+  },
+  "scoreSheet": "27affae9363dae74ad92cdc32d80d91e4db883936816d117120aaa9af372c2b7"
+}

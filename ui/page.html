@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0c121a"><meta name="description" content="独立坦克 Bot RICO。右键绕墙走位，左键射击，观察反弹轨迹，随时加入人机对练。"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230c121a'/%3E%3Cpath d='M5 36 20 9h23l-6 9H25l-2 4h11l8 14H31l-7-10-6 10Z' fill='%23ff9947'/%3E%3C/svg%3E"><title>RICO · 坦克 Bot 对练场</title><!--STYLES-->
+</head>
+<body><div id="app">
+<header class="bar">
+ <div class="signature"><svg width="46" height="39" viewBox="0 0 52 44" fill="none" aria-hidden="true"><path d="M3 35 20 6h24l-6 10H25l-3 5h12l9 15H30l-7-11-6 10Z" fill="currentColor"/><path d="M43 19h6l-6 10-3-5Z" fill="#fff3e4"/></svg><b>RICO</b><span>坦克对练场</span></div>
+ <nav>
+ <button data-open="report" class="nav" id="reportBtn" aria-label="训练战报" title="训练战报"><i data-icon="chart"></i><span>训练战报</span></button>
+ <button data-open="help" class="nav" title="操作说明" aria-label="操作说明"><i data-icon="help"></i><span>操作说明</span></button>
+ <em></em>
+ <button id="sound" class="icon" aria-label="开启音效" title="开启音效" aria-pressed="false"><i data-icon="mute"></i></button>
+ <button id="full" class="icon" title="切换全屏" aria-label="切换全屏"><i data-icon="expand"></i></button>
+ </nav>
+</header>
+<div id="content">
+<main class="duel">
+ <div class="hud">
+  <div class="team blue">
+   <div class="teamIcon"><i data-icon="cross"></i></div><div><strong id="blueName">规则版</strong><div class="reload" id="blueAmmo"></div></div><b class="score" id="blueScore">0</b>
+  </div>
+  <div class="clock"><time id="clock">00:30</time><small id="round">第 1 局</small></div>
+  <div class="team gold">
+   <b class="score" id="orangeScore">0</b><div><strong id="orangeName">RICO</strong><div class="reload" id="orangeAmmo"></div></div><div class="teamIcon"><i data-icon="cpu"></i></div>
+  </div>
+ </div>
+ <div class="stage" id="stage">
+   <canvas id="pitch" role="img" aria-label="反弹炮训练场，蓝色在左侧出生，橙色在右侧出生"></canvas>
+   <div class="pause-screen" id="cover" hidden><b id="bigtext">已暂停</b><span id="subtext"></span><button id="resume" class="hot"></button></div>
+   <div class="outcome" id="endcard" hidden><span id="endline"></span><b id="endtitle"></b><small id="enddesc"></small></div>
+   <div id="replayMark" hidden><span></span>慢放回看　0.5×</div>
+   <div id="count" hidden>3</div>
+ </div>
+ <div class="pads" id="pads" hidden>
+   <div class="stick" id="movePad"><i></i><span>移动</span></div>
+   <div class="mobileHelp">左侧移动<br>右侧瞄准并开火</div>
+   <div class="stick firestick" id="aimPad"><i></i><span>开火</span></div>
+ </div>
+ <div class="transport">
+  <div class="tools">
+   <button id="play" aria-label="暂停" title="暂停或继续 P"><i data-icon="pause"></i></button>
+   <button id="restart" aria-label="重开本局" title="重开本局 R"><i data-icon="again"></i></button>
+   <button id="review" title="回看刚才的弹道" aria-label="慢放回看"><i data-icon="review"></i><span>回看</span></button>
+   <button class="rate" id="rate" title="切换观战速度">1×</button><button id="brake" hidden disabled title="停止移动，或用右键点击自己的坦克">停车</button>
+  </div>
+  <div class="stageChoice"><button id="mapNo" data-open="arena" title="指定地图种子"><i data-icon="map"></i><span id="mapLabel">环线 0531</span></button><button id="shuffle" title="换地图 N"><i data-icon="shuffle"></i><span>换图</span></button></div>
+ </div>
+</main>
+<aside>
+ <section class="hero">
+  <div class="heroText"><span class="optic"><s></s> 独立对战 Bot</span><h1>RICO<span>.</span></h1><p id="desc">自我对弈训练</p></div>
+  <div class="art"><div class="spin"></div><canvas width="444" height="360" id="tank"></canvas></div>
+ </section>
+ <section class="setup">
+  <div class="seg"><button class="sel" id="watch">Bot 对练</button><button id="human">我来挑战</button></div>
+  <label for="opponent" class="lbl" id="oppLabel">选择蓝方对手</label>
+  <div class="select"><span class="disc"></span><select id="opponent" aria-label="蓝方对手"></select><i data-icon="down"></i></div>
+  <div id="playerHelp" hidden><div class="keys"><kbd>右键</kbd> 移动 <kbd>左键</kbd> 开火</div><p>鼠标瞄准 · 右键点自己停车</p></div>
+  <button class="hot" id="mainAction"><span>挑战 RICO</span><i data-icon="arrow"></i></button>
+  <div class="lineOpt">
+    <button id="insight" class="sw" role="switch" aria-checked="false"><span><i data-icon="path"></i>战术视图</span><i class="toggle"></i></button>
+    <button id="guide" class="sw" role="switch" aria-checked="true" hidden><span><i data-icon="target"></i>瞄准辅助线</span><i class="toggle"></i></button>
+  </div>
+ </section>
+ <section class="live">
+   <div class="micro"><span><s></s> RICO 动作</span><b id="act">寻找路线</b></div>
+   <div class="numbers"><div><strong id="shots">0</strong><span>开炮</span></div><div><strong id="banks">0</strong><span>反弹</span></div><div><strong id="ko">0</strong><span>胜局</span></div></div>
+   <div class="lower"><span>本场累计</span><span id="limit">先赢 3 局</span></div>
+ </section>
+ <section class="benchmark" id="benchCard">
+   <div><span>对初始规则版</span><button data-open="report" aria-label="查看实测战报">战报 <i data-icon="up"></i></button></div>
+   <p id="verdict"></p>
+   <div id="bar" aria-hidden="true"></div>
+   <small id="split"></small>
+ </section>
+</aside>
+</div>
+<footer><span id="hint">右键点场地即可接管蓝车。右键移动，左键开火，反弹后也会命中自己。</span><span>芝麻冰　/　RICO 1.0</span></footer>
+</div>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div id="modal"></div></dialog>
+<div id="toast" aria-live="polite"></div>
+<noscript>请使用本机 Edge 或 Chrome 直接打开 HTML 文件，附件内嵌预览可能无法执行脚本。</noscript>
+<!--SCRIPTS-->
+</body></html>
